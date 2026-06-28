@@ -1,4 +1,4 @@
-# 
+# VIP arbitrage trading bot extensiones for Mac OS | Élite arbitrage trading bot extensiones for PC Windows. Featuring API de intercambio centralizado and API de intercambio descentralizado — optimized for maximum performance.
 
 
 
